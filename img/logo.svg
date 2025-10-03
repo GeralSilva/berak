@@ -1,0 +1,20 @@
+<svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo del logo (opcional) -->
+  <rect width="200" height="80" fill="transparent"/>
+  
+  <!-- Texto principal "Berak" -->
+  <text x="100" y="45" font-family="'Playfair Display', serif" font-size="32" font-weight="700" text-anchor="middle" fill="#8B4513">Berak</text>
+  
+  <!-- Texto secundario "Valle de Bendición" -->
+  <text x="100" y="65" font-family="'Montserrat', sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#D4AF37">Valle de Bendición</text>
+  
+  <!-- Elementos decorativos -->
+  <path d="M30,30 Q100,10 170,30" stroke="#D4AF37" stroke-width="2" fill="transparent"/>
+  <path d="M30,70 Q100,90 170,70" stroke="#D4AF37" stroke-width="2" fill="transparent"/>
+  
+  <!-- Pequeños detalles dorados -->
+  <circle cx="30" cy="30" r="3" fill="#D4AF37"/>
+  <circle cx="170" cy="30" r="3" fill="#D4AF37"/>
+  <circle cx="30" cy="70" r="3" fill="#D4AF37"/>
+  <circle cx="170" cy="70" r="3" fill="#D4AF37"/>
+</svg>
